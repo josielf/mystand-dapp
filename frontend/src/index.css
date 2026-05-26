@@ -109,3 +109,29 @@ code {
   padding: 4px 8px;
   background: var(--code-bg);
 }
+
+@import "tailwindcss";
+
+@theme {
+  /* Paleta oficial Stellar */
+  --color-stellar-blue:     #0066CC;
+  --color-stellar-blue-mid: #185FA5;
+  --color-stellar-blue-lt:  #E6F1FB;
+  --color-stellar-dark:     #1D1D1D;
+  --color-stellar-gray:     #6B7280;
+  --color-stellar-white:    #FFFFFF;
+  /* Feedback */
+  --color-success:          #1D9E75;
+  --color-warning:          #BA7517;
+  --color-error:            #E24B4A;
+  /* Tipografia */
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", "Fira Code", monospace;
+  /* Border radius */
+  --radius-sm:  4px;
+  --radius-md:  8px;
+  --radius-lg:  12px;
+  --radius-xl:  16px;
+}
+
+
