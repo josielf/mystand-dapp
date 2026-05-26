@@ -1,0 +1,31 @@
+# ============ RUST / SOROBAN ============
+/target/
+**/*.wasm
+Cargo.lock
+# Cargo.lock: ignorar para libs, commitar para apps
+# Para contratos Soroban: ignorar é a convenção
+
+# ============ NODE / FRONTEND ============
+node_modules/
+dist/
+.next/
+build/
+*.tsbuildinfo
+
+# ============ VARIÁVEIS DE AMBIENTE ============
+.env
+.env.local
+.env.*.local
+.env.production
+# CRÍTICO: chaves Stellar (S...) nunca devem ir pro git
+
+# ============ STELLAR / SOROBAN CLI ============
+.stellar/
+# Contém identidades e config local do stellar CLI
+
+# ============ EDITORES / SO ============
+.DS_Store
+.vscode/settings.json
+.idea/
+*.swp
+*.swo

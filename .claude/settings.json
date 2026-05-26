@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cargo build*)",
+      "Bash(cargo test*)",
+      "Bash(cargo check*)",
+      "Bash(cargo clippy*)",
+      "Bash(stellar contract build*)",
+      "Bash(stellar contract invoke --network testnet*)",
+      "Bash(npm run*)",
+      "Bash(npm install*)",
+      "Bash(git status)",
+      "Bash(git diff*)",
+      "Write(contracts/**)",
+      "Write(frontend/src/**)"
+    ],
+    "deny": [
+      "Bash(stellar contract deploy --network mainnet*)",
+      "Bash(rm -rf*)",
+      "Bash(git push --force*)",
+      "Write(.env*)"
+    ]
+  }
+}
